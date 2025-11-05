@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kod Topish O‘yini 💻</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1 class="title">💻 Kod Topish O‘yini</h1>
+
+    <div class="start-box fade-in">
+      <h3>Texnologiyani qanchalik bilasan?</h3>
+      <button id="startBtn" class="btn start pulse">Boshlash 🚀</button>
+    </div>
+
+    <div class="quiz-box hidden">
+      <h2 id="question" class="fade-in">Savol yuklanmoqda...</h2>
+      <div id="options" class="options"></div>
+      <div class="score-box" id="score">Ball: 0</div>
+    </div>
+
+    <div class="result-box hidden">
+      <h2 class="slide-up">🎉 O‘yin tugadi!</h2>
+      <p id="finalScore" class="fade-in"></p>
+      <button id="restartBtn" class="btn glow">Qayta o‘ynash 🔁</button>
+    </div>
+  </div>
+
+  <canvas id="confetti"></canvas>
+  <script src="script.js"></script>
+</body>
+</html>

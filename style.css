@@ -1,0 +1,117 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #0a0a0f, #001f3f, #020024);
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.container {
+  width: 90%;
+  max-width: 600px;
+  text-align: center;
+}
+
+.title {
+  font-size: 2.3rem;
+  margin-bottom: 20px;
+  color: #00eaff;
+  text-shadow: 0 0 15px #00eaff, 0 0 30px #007fff;
+  animation: glow 2s infinite alternate;
+}
+
+.btn {
+  margin-top: 20px;
+  background: linear-gradient(90deg, #00eaff, #00ffae);
+  color: #000;
+  border: none;
+  padding: 12px 25px;
+  font-size: 1.1rem;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 20px #00eaff;
+}
+
+.options {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.option {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid #00eaff;
+  border-radius: 15px;
+  padding: 10px;
+  cursor: pointer;
+  transition: 0.4s;
+}
+
+.option:hover {
+  background: #00eaff;
+  color: #000;
+  transform: scale(1.05);
+}
+
+.hidden {
+  display: none;
+}
+
+.score-box {
+  margin-top: 15px;
+  font-weight: 600;
+  color: #00ffae;
+  font-size: 1.1rem;
+}
+
+.result-box h2 {
+  font-size: 2rem;
+  color: #00ffae;
+}
+
+canvas {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+/* 🔹 Animations */
+@keyframes glow {
+  from { text-shadow: 0 0 10px #00eaff; }
+  to { text-shadow: 0 0 25px #00c8ff, 0 0 50px #00eaff; }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes pulse {
+  0%, 100% { transform: scale(1); box-shadow: 0 0 10px #00eaff; }
+  50% { transform: scale(1.08); box-shadow: 0 0 25px #00ffae; }
+}
